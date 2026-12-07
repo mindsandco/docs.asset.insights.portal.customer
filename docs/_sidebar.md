@@ -8,5 +8,5 @@
 - [Features](features.md)
 - [Edge connectors](edge-connectors.md)
 - [Architecture](architecture.md)
-- [Pricing](pricing.md)
+<!-- - [Pricing](pricing.md) -->
 - [Get in touch](get-in-touch.md)
